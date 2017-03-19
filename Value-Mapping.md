@@ -23,7 +23,7 @@ The response can be represented as a tree (see bottom). So you have to draw some
   * First column: Should the value be saved with the object (eg Post, wp_posts table) or as meta (eg Post-meta, wp_postmeta)?
   * Second column: The option key. If first column is Object, only some keys are valid.
   * Third column: This column represents the response. The root node represents the defined root. The nodes are not unique (eg user: assign a node "name" as user_nicename, display_name and first_name)
-  * If the first two columns have entries, the value represented by the node will be saved to the db. The value can be a string or an array.  
+  * If the first two columns have entries and the value represented by the node exists in the response, the value will be saved to the db. The value can be a string or an array.  
 
 
 ### example response
