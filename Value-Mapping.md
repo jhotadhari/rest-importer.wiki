@@ -15,8 +15,8 @@ The response can be represented as a tree (see bottom). So you have to draw some
 * **Define Root** Where to start traversing the response tree? Seperator (without quotes): "=>"
   * If you need to skip some levels of the tree.
   * If empty, the root will be the actual root of the response.
-  * Example (tree at the bottom) to loop lovely_people (without quotes): "results=>lovely_people"
-  * Example (tree at the bottom to loop Aila Starmanova children (without quotes): "results=>lovely_people=>0=>children"
+  * Example (tree at the bottom) to loop lovely_people: ```results=>lovely_people```
+  * Example (tree at the bottom to loop Aila Starmanova children: ```results=>lovely_people=>0=>children```
 * **Mapping Tree** ```*Required``` The actual map representing the response
   * Rebuild the response structure and assign the nodes as values (string|array) to WordPress objects and meta.
   * Right click on the fileds and nodes to edit.
