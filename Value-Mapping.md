@@ -5,13 +5,13 @@ The response can be represented as a tree (see bottom). So you have to draw some
 ### Fields
 * **Map id** ```*Required``` A unique identifier.
 * **WP Object Type** ```*Required``` Save the response as WordPress Posts or Users.
-  If Post
-    * **Post type** ```*Required``` Choose from the list of available post types
-    * **Post status** ```*Required``` Choose from the list of available post statuses
-    * **Post title** A default post title. This may be overwritten by the mapping tree.
-  If User
-    * **User Role** ```*Required``` Choose from the list of available User Roles
-    * **If user exists** ```*Required```
+* If Object Type Post
+  * **Post type** ```*Required``` Choose from the list of available post types
+  * **Post status** ```*Required``` Choose from the list of available post statuses
+  * **Post title** A default post title. This may be overwritten by the mapping tree.
+* If Object Type User
+  * **User Role** ```*Required``` Choose from the list of available User Roles
+  * **If user exists** ```*Required```
 * **Define Root** Where to start traversing the response tree? Seperator (without quotes): "=>"
   * If you need to skip some levels of the tree.
   * If empty, the root will be the actual root of the response.
