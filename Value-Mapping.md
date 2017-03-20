@@ -12,7 +12,8 @@ The response can be represented as a tree (see bottom). So you have to draw some
 * If Object Type User
   * **User Role** ```*Required``` Choose from the list of available User Roles
   * **If user exists** ```*Required```
-* **Define Root** Where to start traversing the response tree? Seperator (without quotes): "=>"
+* **Define Root** Where to start traversing the response tree?
+  * Seperator: ```=>```
   * If you need to skip some levels of the tree.
   * If empty, the root will be the actual root of the response.
   * Example (tree at the bottom) to loop lovely_people: ```results=>lovely_people```
@@ -26,10 +27,12 @@ The response can be represented as a tree (see bottom). So you have to draw some
   * If the first two columns have entries and the value represented by the node exists in the response, the value will be saved to the db. The value can be a string or an array.  
 
 
-### example response
+### Example Response
 
 This is an example of a response tree (Want a real one? Switch to the Import tab, do some test requests and print them as admin notice):
-```Array
+
+```
+Array
 (
     [results] => Array
         (
@@ -82,4 +85,5 @@ This is an example of a response tree (Want a real one? Switch to the Import tab
 
         )
 
-)```
+)
+```
