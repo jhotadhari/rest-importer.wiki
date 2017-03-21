@@ -24,7 +24,7 @@ Many hooks and filters have dynamic names. The dynamic parts are:
   * ```$this->obj_data``` The Post/User data
   * ```$this->obj_meta``` The postmeta or usermeta
 * If you want to do something else then just storing values (as raw as they are) into the db, this hook will be very useful.
-* Examples ???
+* Examples [connect with Geo-Mashup plugin and Post to Posts Plugin](https://github.com/jhotadhari/rest-importer/wiki/Example#lets-do-something-advanced-and-use-the-remp_insert_request-id_finished-hook)
 
 
 ## Filter Hooks
